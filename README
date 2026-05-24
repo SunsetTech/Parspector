@@ -1,0 +1,32 @@
+What is this?
+	A small tool to visualize and inspect how an Adapt grammar parses some input
+
+Features:
+	Step into, out of, and over parsing steps
+	Set and step to breakpoints
+	View object results of finished intermediate parse steps
+	Display rule stack
+	Display grammar with highlighted active rules
+
+How to use?
+	execute: love <PathToRepo> <AdaptGrammarModule> <PathToInput>
+	Controls:
+		=/+ doubles parse steps per frame
+		- halves parse steps per frame
+		r reloads the grammar and input and resets the application state
+		n advance to the next parsing step
+		o step over the next parsing step
+		e exit the current parsing step
+		b advance to the next breakpoint
+		w/a/s/d navigate panel 1
+		<arrow key> navigate panel 2
+		<numpad arrow keys> navigate panel 3
+		panel 4 navigation not yet implemented
+		<scroll wheel> increase/decrease font size
+
+Dependencies:
+	Moonrise
+
+Notes:
+	Not intended for production use
+	Maintenance and fixes not guaranteed

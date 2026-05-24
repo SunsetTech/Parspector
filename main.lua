@@ -64,11 +64,8 @@ local ParserState, ParserRoutine = CreateParser(
 function love.load()
 	love.keyboard.setKeyRepeat(true)
 	Font = love.graphics.newFont("Font.ttf", 12)
-
 	CharWidth  = Font:getWidth("A")
 	CharHeight = Font:getHeight()
-
-
 	CharGrid  = {{}}
 	ColorGrid = {}
 	BreakpointGrid = {}
@@ -154,13 +151,9 @@ end
 local function RecalculateGrammarView()
 	GrammarLines = {}
 	CalculateGrammarView("Root", ParserState.Root, 0)
-	--[[for _, Line in pairs(GrammarLines) do
-		print(Line[1])
-	end]]
 end
 
 RecalculateGrammarView()
-
 
 local function OnEnter(Pattern)
 	table.insert(PathStack, ParserState.NameMap[Pattern])
